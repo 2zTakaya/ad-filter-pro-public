@@ -155,11 +155,9 @@ aax.amazon-adsystem.com
 aan.amazon.com
 amazonclix.com
 
-bigo.sg
 ads.bigo.sg
 api.bigo.sg
 
-bytedance.com
 byteoversea.com
 isnssdk.com
 
