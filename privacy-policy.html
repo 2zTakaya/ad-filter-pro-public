@@ -4,7 +4,7 @@
   <meta name="google-site-verification" content="z4WeuKTrYUz9OseRXbo72YevRh8yGP_V0QPSRFs8lKU" />
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ad Filter Pro Privacy Policy</title>
+  <title>AdFilter Pro Privacy Policy</title>
   <style>
     :root {
       color-scheme: light dark;
@@ -61,32 +61,48 @@
 <body>
   <main>
     <nav aria-label="言語 / Language"><a href="#ja">日本語</a> · <a href="#en" lang="en">English</a></nav>
+    <p><strong><a href="#delete-ja">データの削除を依頼する</a> · <a href="#delete-en" lang="en">Request data deletion</a></strong></p>
 
     <section id="en" lang="en">
-      <h1>Ad Filter Pro Privacy Policy</h1>
-      <p class="updated">Last updated <time datetime="2026-12-12">December 12, 2026</time></p>
+      <h1>AdFilter Pro Privacy Policy</h1>
+      <p class="updated">Last updated <time datetime="2026-12-19">December 19, 2026</time></p>
 
       <p>
-        This Privacy Policy explains how Ad Filter Pro handles data when you use the app.
-        Ad Filter Pro is a local VPN-based DNS filtering app for Android.
+        This Privacy Policy explains how AdFilter Pro handles data when you use the app.
+        2zoo App Studio provides AdFilter Pro, an Android app that filters DNS requests using a local VPN.
       </p>
 
       <h2>Data processed for DNS filtering</h2>
       <p>
-        When protection is turned on, Ad Filter Pro processes DNS requests on your device
+        When protection is turned on, AdFilter Pro processes DNS requests on your device
         to identify and block requests to advertising, tracking, scam, phishing, or risky domains.
-        DNS requests that are not blocked may be forwarded to the DNS provider selected in the app,
-        such as Cloudflare, Google DNS, or Quad9, so that the requested domain can be resolved.
+        While protection is running, including in the background, the local VPN forwards DNS
+        queries that need external resolution to your selected provider. Queries may also be
+        forwarded while filtering is temporarily paused. The developer does not operate a relay
+        server for these queries or use them for advertising or marketing.
       </p>
       <p>
-        DNS request data may include domain names requested by apps or websites on your device.
-        This processing is required for the app's DNS protection feature. Ad Filter Pro does not
-        use this data for advertising or marketing.
+        The DNS provider receives the requested domain name and the public IP address of the
+        connection. Domain names can reveal which sites and services you use. Providers may keep
+        logs or estimate your region from the IP address. Their policies explain how they use
+        and retain this information. You can choose
+        <a href="https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/">Cloudflare</a> (default),
+        <a href="https://developers.google.com/speed/public-dns/privacy">Google Public DNS</a> or
+        <a href="https://quad9.net/privacy/policy/">Quad9</a>.
+      </p>
+      <h2>DNS encryption</h2>
+      <p>
+        By default, the app sends DNS queries to the provider without encryption over UDP port 53.
+        Others on the network may be able to read these queries. From version code 22, you can turn on DNS over HTTPS
+        (DoH) in settings to encrypt DNS traffic between the local VPN and your chosen provider.
+        The provider can still read the queries. If the encrypted connection fails, the app does
+        not automatically switch providers or revert to unencrypted DNS. Name resolution may fail.
+        This setting does not encrypt other app traffic.
       </p>
 
       <h2>Data stored on your device</h2>
       <p>
-        Ad Filter Pro stores settings and domain rules on your device. Depending on your statistics
+        AdFilter Pro stores settings and domain rules on your device. Depending on your statistics
         settings, it also stores protection statistics, blocked domains and records of domains that
         were not blocked. These records help you review blocks and identify possible new rules.
         The app does not automatically send these records to the developer.
@@ -101,9 +117,24 @@
           per check. The app removes expired results when it refreshes the history.</li>
       </ul>
       <p>
-        Choose “Clear results and history” on the investigation screen to delete the investigation
-        records and keep your rules. To remove all local app data, including settings, rules and
-        statistics, clear the app’s storage in Android settings.
+        From version code 22, if you try blocking a domain for up to 10 minutes, the temporary rule can survive
+        an app restart, even in the free version. Depending on your statistics settings, the app
+        stores the trial domain, investigation start time, expiry, blocked query count, last block
+        time and your optional rating locally. It removes trial feedback when you cancel the trial,
+        save the rule permanently or the app processes its expiry. A saved rule stays in effect.
+      </p>
+      <p>
+        “Clear results and history” deletes investigation results. It keeps rules, ongoing trial
+        feedback and regular statistics. The 14-day limits above do not apply to all statistics or
+        blocked-domain history. To exclude apps from protection, the app reads launchable apps on
+        your device and stores the package names you exclude locally. The app does not send this
+        list to the developer.
+      </p>
+      <p>
+        To remove all local app data, including settings, rules and statistics, clear the app’s
+        storage in Android settings. This does not delete records held by DNS providers.
+        Starting with version code 22, the app requests that Android include only the app language
+        preference in automatic backups and device transfers. This does not delete earlier backups.
       </p>
 
       <h2>Optional filter reports</h2>
@@ -124,16 +155,22 @@
         “Copy body” places the report body on your device’s clipboard.
       </p>
 
-      <h2>How support handles your email</h2>
+      <h2 id="delete-en">Report emails and data deletion requests</h2>
       <p>
-        If you send the email, Ad Filter Pro support at <a href="mailto:adfilterpro.support@gmail.com">adfilterpro.support@gmail.com</a>
+        To request deletion of a report and the associated sender address, email
+        <a href="mailto:adfilterpro.support@gmail.com">adfilterpro.support@gmail.com</a>.
+        Tell us which report to delete, for example by giving the approximate date you sent it.
+        You do not need to resend the report or your browsing history.
+      </p>
+      <p>
+        If you email a report, AdFilter Pro support
         receives your email address, the report and anything you add. We use this information to
         investigate the issue, improve filters and respond to your inquiry.
       </p>
       <p>
         We keep received reports and sender email addresses only as long as needed to investigate
-        and respond to inquiries. We delete them when they are no longer needed. To request deletion,
-        contact support at the address above. Clearing local history does not delete email already sent.
+        and respond to inquiries. We delete them when they are no longer needed.
+        Clearing local history does not delete email already sent.
         Your drafts, sent messages and clipboard are managed separately by your email app, email
         provider or device.
       </p>
@@ -147,14 +184,15 @@
 
       <h2>Purchases</h2>
       <p>
-        Ad Filter Pro uses Google Play Billing for premium subscriptions. Payments are processed
-        by Google Play. The app checks subscription entitlement status to enable premium features,
+        AdFilter Pro uses Google Play Billing for premium subscriptions. Payments are processed
+        by Google Play. The app sends a purchase token to Google Play to acknowledge a purchase.
+        The app checks subscription entitlement status to enable premium features,
         but it does not receive or store your payment card information.
       </p>
 
       <h2>Accounts and personal information</h2>
       <p>
-        Ad Filter Pro has no user accounts. The app does not automatically collect your name,
+        AdFilter Pro has no user accounts. The app does not automatically collect your name,
         email address, phone number, precise location, contacts, photos, videos, audio files,
         calendar events or messages.
       </p>
@@ -181,30 +219,44 @@
     <hr class="section-divider">
 
     <section id="ja" lang="ja">
-      <h1>Ad Filter Pro プライバシーポリシー</h1>
-      <p class="updated">最終更新日　<time datetime="2026-12-12">2026年12月12日</time></p>
+      <h1>AdFilter Pro プライバシーポリシー</h1>
+      <p class="updated">最終更新日　<time datetime="2026-12-19">2026年12月19日</time></p>
 
       <p>
-        本プライバシーポリシーは、Ad Filter Pro の利用時にアプリがデータをどのように扱うかを説明するものです。
-        Ad Filter Pro は、Android 向けのローカル VPN 型 DNS フィルタリングアプリです。
+        本プライバシーポリシーは、AdFilter Pro の利用時にアプリがデータをどのように扱うかを説明するものです。
+        AdFilter Pro は、2zoo App Studio が提供する Android 向けのローカル VPN 型 DNS フィルタリングアプリです。
       </p>
 
       <h2>DNSフィルタリングのために処理するデータ</h2>
       <p>
-        保護がオンになっている間、Ad Filter Pro は端末上で DNS リクエストを処理し、広告、トラッカー、
+        保護がオンになっている間、AdFilter Pro は端末上で DNS リクエストを処理し、広告、トラッカー、
         詐欺、フィッシング、危険性のあるドメインへのリクエストを識別してブロックします。
-        ブロックされなかった DNS リクエストは、ドメイン解決のために、アプリで選択された DNS プロバイダー
-        （Cloudflare、Google DNS、Quad9 など）へ転送される場合があります。
+        保護の動作中は、バックグラウンドでも、外部での名前解決が必要な問い合わせを選択中の DNS 事業者に送信します。
+        フィルタリングの一時停止中も問い合わせを転送する場合があります。
+        開発者のサーバーを経由することはなく、開発者がこれらの情報を広告やマーケティングに使うこともありません。
       </p>
       <p>
-        DNS リクエストデータには、端末上のアプリやウェブサイトが要求したドメイン名が含まれる場合があります。
-        この処理は、アプリの DNS 保護機能を提供するために必要です。Ad Filter Pro は、このデータを広告や
-        マーケティング目的で使用しません。
+        DNS 事業者には、問い合わせたドメイン名と接続元の公開 IP アドレスが伝わります。
+        ドメイン名から利用したサイトやサービスが推測されることがあります。
+        事業者によってはログを保存したり、IP アドレスからおおよその地域を推定したりします。
+        選択できる事業者は
+        <a href="https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/">Cloudflare</a>（初期設定）、
+        <a href="https://developers.google.com/speed/public-dns/privacy">Google Public DNS</a>、
+        <a href="https://quad9.net/privacy/policy/">Quad9</a> です。利用目的や保存期間は各社の方針をご覧ください。
+      </p>
+      <h2>DNS の暗号化</h2>
+      <p>
+        初期設定では、DNS 問い合わせを暗号化せずに送信します（UDP ポート53）。
+        通信経路上で第三者が問い合わせ内容を読み取れる場合があります。
+        バージョンコード22以降は、設定の「外部DNSと暗号化」で DNS over HTTPS（DoH）をオンにすると、端末内の VPN と選択した事業者の間の
+        DNS 通信を暗号化します。事業者には問い合わせ内容が伝わります。
+        暗号化接続に失敗しても、別の事業者や暗号化されていない DNS には自動で切り替わりません。名前解決ができなくなる場合があります。
+        この設定による暗号化の対象は、この区間の DNS 通信に限られます。
       </p>
 
       <h2>端末内に保存するデータ</h2>
       <p>
-        Ad Filter Pro は、設定とドメインルールを端末内に保存します。統計の設定に応じて、保護統計、
+        AdFilter Pro は、設定とドメインルールを端末内に保存します。統計の設定に応じて、保護統計、
         ブロックしたドメインの履歴、ブロックしなかったドメインの記録も保存します。
         これらの記録は、ブロック状況の確認や新しいルールの候補の表示に使います。
         アプリがこれらの記録を開発者に自動送信することはありません。
@@ -217,8 +269,22 @@
           期限を過ぎた結果は履歴の更新時に削除します。</li>
       </ul>
       <p>
-        広告調査画面の「調査結果と履歴を削除」で、設定したルールを残したまま調査の記録を削除できます。
-        端末内にある本アプリの全データ（設定、ルール、統計を含む）を削除するには、Android の設定から本アプリのストレージを消去してください。
+        バージョンコード22以降でドメインを一時ブロックする場合（最長10分）、無料版でもアプリの再起動後に一時ルールが残ることがあります。
+        統計設定に応じて、試行対象のドメイン、調査開始時刻、期限、DNS 遮断件数、最終遮断時刻、任意の評価を端末内に記録します。
+        試行の取り消し、常時ブロックへの変更、またはアプリが期限切れを処理した時点で、試行の件数や評価などを削除します。
+        常時ブロックに変更した場合はルールが残ります。
+      </p>
+      <p>
+        広告調査画面の「調査結果と履歴を削除」で調査結果を消去できます。ルール、進行中の試行の件数や評価、通常の統計は残ります。
+        上記の14日間という期限は、すべての統計やブロック履歴に適用されるものではありません。
+        保護から除外するアプリの選択画面では、端末上で起動可能なアプリの一覧を参照し、除外したアプリのパッケージ名を端末内に保存します。
+        この一覧を開発者に送信することはありません。
+      </p>
+      <p>
+        端末内にある本アプリの全データ（設定、ルール、統計を含む）を削除するには、Android の設定で本アプリのストレージを消去してください。
+        DNS 事業者が保有する記録はこの操作では削除されません。
+        バージョンコード22以降、本アプリは Android の自動バックアップと端末間移行の対象をアプリの言語設定だけに制限するよう指定しています。
+        過去のバックアップを削除する機能はありません。
       </p>
 
       <h2>フィルター改善のための任意の報告</h2>
@@ -239,15 +305,21 @@
         「本文をコピー」を選ぶと、報告本文が端末のクリップボードに保存されます。
       </p>
 
-      <h2>サポートでの報告メールの取り扱い</h2>
+      <h2 id="delete-ja">報告メールの取り扱いとデータの削除依頼</h2>
       <p>
-        メールを送信すると、Ad Filter Pro のサポート窓口（<a href="mailto:adfilterpro.support@gmail.com">adfilterpro.support@gmail.com</a>）が
+        報告メールと送信元メールアドレスの削除をご希望の場合は、
+        <a href="mailto:adfilterpro.support@gmail.com">adfilterpro.support@gmail.com</a> にご連絡ください。
+        おおよその送信日など、削除したい報告を特定できる情報をお知らせください。
+        報告本文や閲覧履歴を再送する必要はありません。
+      </p>
+      <p>
+        報告メールを送信すると、AdFilter Pro のサポート窓口が
         送信元メールアドレス、報告内容、ご自身で追加した情報を受け取ります。
         これらの情報は、問題の調査、フィルターの改善、お問い合わせへの対応に使います。
       </p>
       <p>
         受信した報告メールと送信元メールアドレスは、調査・お問い合わせ対応に必要な間だけ保管し、不要になったら削除します。
-        削除をご希望の場合は、上記のサポート窓口にご連絡ください。端末内の履歴を削除しても、送信済みのメールは削除されません。
+        端末内の履歴を削除しても、送信済みのメールは削除されません。
         下書きや送信済みメールはご利用のメールアプリやメールサービスが、クリップボードは端末がそれぞれ管理します。
       </p>
 
@@ -260,14 +332,15 @@
 
       <h2>購入</h2>
       <p>
-        Ad Filter Pro は、プレミアムサブスクリプションに Google Play Billing を使用します。
-        支払いは Google Play によって処理されます。アプリはプレミアム機能を有効にするために
+        AdFilter Pro は、プレミアムサブスクリプションに Google Play Billing を使用します。
+        支払いは Google Play が処理します。購入の承認時に、アプリは Google Play に購入トークンを送ります。
+        アプリはプレミアム機能を有効にするために
         サブスクリプションの有効状態を確認しますが、支払いカード情報を受け取ったり保存したりしません。
       </p>
 
       <h2>アカウントと個人情報</h2>
       <p>
-        Ad Filter Pro はユーザーアカウント機能を提供していません。
+        AdFilter Pro はユーザーアカウント機能を提供していません。
         アプリが氏名、メールアドレス、電話番号、正確な位置情報、連絡先、写真、動画、
         音声ファイル、カレンダーの予定、メッセージを自動で収集することはありません。
       </p>
