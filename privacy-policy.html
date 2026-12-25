@@ -65,7 +65,7 @@
 
     <section id="en" lang="en">
       <h1>AdFilter Pro Privacy Policy</h1>
-      <p class="updated">Last updated <time datetime="2026-12-24">December 24, 2026</time></p>
+      <p class="updated">Last updated <time datetime="2026-12-25">December 25, 2026</time></p>
 
       <p>
         This Privacy Policy explains how AdFilter Pro handles data when you use the app.
@@ -75,10 +75,11 @@
       <h2>Data processed for DNS filtering</h2>
       <p>
         When protection is turned on, AdFilter Pro processes DNS requests on your device
-        to identify and block requests to advertising, tracking, scam, phishing, or risky domains.
+        to identify and block requests to advertising and tracking domains, and to domains that its
+        lists or rules treat as dangerous.
         While protection is running, including in the background, the local VPN forwards DNS
-        queries that need external resolution to your selected provider. Queries may also be
-        forwarded while filtering is temporarily paused. The developer does not operate a relay
+        queries that need external resolution to your selected provider. While filtering is
+        temporarily paused, queries that would normally be blocked are forwarded too. The developer does not operate a relay
         server for these queries or use them for advertising or marketing.
       </p>
       <p>
@@ -89,6 +90,12 @@
         <a href="https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/">Cloudflare</a> (default),
         <a href="https://developers.google.com/speed/public-dns/privacy">Google Public DNS</a> or
         <a href="https://quad9.net/privacy/policy/">Quad9</a>.
+        From version code 36, you can also choose Cloudflare Security (1.1.1.2). It is run by Cloudflare
+        and covered by the same Cloudflare policy.
+      </p>
+      <p>
+        Cloudflare Security and Quad9 also block domains that the provider classifies as dangerous.
+        The provider makes that decision using the domain name in each query it receives.
       </p>
       <h2>DNS encryption</h2>
       <p>
@@ -198,6 +205,11 @@
         URLs you add. The hosting service may receive your IP address, the requested URL and the
         time of the request.
       </p>
+      <p>
+        From version code 36, you can also update the official filters manually in Settings. If an official
+        filter in use has not been updated for a week or more, the app may download it automatically over
+        mobile data or another metered connection. This automatic download does not run while roaming.
+      </p>
 
       <h2>Purchases</h2>
       <p>
@@ -243,7 +255,7 @@
 
     <section id="ja" lang="ja">
       <h1>AdFilter Pro プライバシーポリシー</h1>
-      <p class="updated">最終更新日　<time datetime="2026-12-24">2026年12月24日</time></p>
+      <p class="updated">最終更新日　<time datetime="2026-12-25">2026年12月25日</time></p>
 
       <p>
         本プライバシーポリシーは、AdFilter Pro の利用時にアプリがデータをどのように扱うかを説明するものです。
@@ -252,10 +264,10 @@
 
       <h2>DNSフィルタリングのために処理するデータ</h2>
       <p>
-        保護がオンになっている間、AdFilter Pro は端末上で DNS リクエストを処理し、広告、トラッカー、
-        詐欺、フィッシング、危険性のあるドメインへのリクエストを識別してブロックします。
+        保護がオンになっている間、AdFilter Pro は端末上で DNS リクエストを処理し、広告やトラッカーのドメイン、
+        リストやルールで危険と判定したドメインへのリクエストを識別してブロックします。
         保護の動作中は、バックグラウンドでも、外部での名前解決が必要な問い合わせを選択中の DNS 事業者に送信します。
-        フィルタリングの一時停止中も問い合わせを転送する場合があります。
+        フィルタリングの一時停止中は、ブロック対象の問い合わせも転送します。
         開発者のサーバーを経由することはなく、開発者がこれらの情報を広告やマーケティングに使うこともありません。
       </p>
       <p>
@@ -265,7 +277,13 @@
         選択できる事業者は
         <a href="https://developers.cloudflare.com/1.1.1.1/privacy/public-dns-resolver/">Cloudflare</a>（初期設定）、
         <a href="https://developers.google.com/speed/public-dns/privacy">Google Public DNS</a>、
-        <a href="https://quad9.net/privacy/policy/">Quad9</a> です。利用目的や保存期間は各社の方針をご覧ください。
+        <a href="https://quad9.net/privacy/policy/">Quad9</a> です。
+        バージョンコード36以降は、Cloudflare Security（1.1.1.2）も選択できます。運営は Cloudflare で、同社の上記の方針が適用されます。
+        利用目的や保存期間は各社の方針をご覧ください。
+      </p>
+      <p>
+        Cloudflare Security と Quad9 は、事業者が危険と判定したドメインもブロックします。
+        判定は、事業者が受け取った問い合わせのドメイン名をもとに、事業者側で行われます。
       </p>
       <h2>DNS の暗号化</h2>
       <p>
@@ -366,6 +384,11 @@
         アプリは GitHub から公式フィルターの更新データを取得します。
         ご自身で追加した URL からフィルターを取得することもあります。
         配信元は、IP アドレス、リクエスト先の URL、リクエスト日時を受け取る場合があります。
+      </p>
+      <p>
+        バージョンコード36以降は、設定から公式フィルターを手動で更新することもできます。
+        使用中の公式フィルターが1週間以上更新されていない場合は、モバイル通信などの従量制接続でも自動で取得することがあります。
+        ローミング中は、この自動取得を行いません。
       </p>
 
       <h2>購入</h2>
